@@ -1,0 +1,5 @@
+item,value
+rows in the file,100000
+old IQR method: rows left,48012
+rows flagged by IQR (measured columns only),11395
+rows used in the analysis,100000

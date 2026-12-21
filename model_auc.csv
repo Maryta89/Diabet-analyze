@@ -1,0 +1,3 @@
+model,auc
+without glucose measures,0.664
+with glucose measures,0.934

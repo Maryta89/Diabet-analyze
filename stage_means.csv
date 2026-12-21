@@ -1,0 +1,4 @@
+diabetes_stage,hba1c,glucose_fasting,glucose_postprandial,bmi,systolic_bp,diastolic_bp
+No Diabetes,5.2,90.06,114.57,24.64,112.3,74.28
+Pre-Diabetes,6.01,105.77,141.58,25.33,114.63,75.04
+Type 2,6.97,116.8,175.95,25.9,116.95,75.48
