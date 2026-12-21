@@ -12,10 +12,10 @@ What differs between people with and without a diagnosed diabetes? An explorator
 
 These are associations in an exploratory analysis. They are not medical advice.
 
-![Measures by diabetes stage](figures/diabetes_stages.png)
-![Fasting glucose and HbA1c by diagnosis](figures/diabetes_distributions.png)
-![Effect sizes](figures/diabetes_effect_sizes.png)
-![Model results](figures/diabetes_model.png)
+![Measures by diabetes stage](diabetes_stages.png)
+![Fasting glucose and HbA1c by diagnosis](diabetes_distributions.png)
+![Effect sizes](diabetes_effect_sizes.png)
+![Model results](diabetes_model.png)
 
 ## Questions
 
