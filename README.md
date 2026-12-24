@@ -49,7 +49,8 @@ Tested with Python 3.12, pandas 2.3, NumPy 2.3, SciPy 1.16, statsmodels 0.15, Pl
 ## Data
 
 - File: `diabetes_dataset.csv`, 100,000 rows and 31 columns. No missing values and no duplicate rows.
-- Source and license: (add the link to the dataset page and its license here)
+- Source: [Diabetes Health Indicators Dataset](https://www.kaggle.com/datasets/mohankrishnathalla/diabetes-health-indicators-dataset) by Mohan Krishna Thalla, Kaggle. License: CC0 (Public Domain).
+* The data is synthetic and does not contain real patient records. The results do not describe real patients.
 
 ## Cleaning decisions
 
