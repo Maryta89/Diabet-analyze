@@ -2,7 +2,7 @@
 
 What differs between people with and without a diagnosed diabetes? An exploratory analysis of 100,000 people with Python.   
 
-## Main results
+## Main results   
 
 - HbA1c (6.97 vs 5.84, d = 1.89), post-meal glucose (175.9 vs 136.2, d = 1.66) and fasting glucose (116.8 vs 102.6, d = 1.21) separate the two groups most. These large differences are expected, because the diagnosis is closely tied to these measures in this dataset.
 - BMI and systolic blood pressure differ only a little (d = 0.20 for both). Alcohol consumption and sleep show no difference.
