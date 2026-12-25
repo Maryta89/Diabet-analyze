@@ -45,7 +45,7 @@ The interactive charts in `figures/*.html` are not displayed on GitHub. Download
 3. Open `diabetes_analysis.ipynb` in JupyterLab, in the same folder as the csv file.
 4. Run `Kernel > Restart Kernel and Run All Cells`.
 
-Tested with Python 3.12, pandas 2.3, NumPy 2.3, SciPy 1.16, statsmodels 0.15, Plotly 7.1 and matplotlib 3.10.
+Tested with Python 3.12, pandas 2.3, NumPy 2.3, SciPy 1.16, statsmodels 0.15, Plotly 7.1 and matplotlib 3.10.   
 
 ## Data
 
