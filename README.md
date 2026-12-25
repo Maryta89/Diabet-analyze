@@ -23,6 +23,7 @@ These are associations in an exploratory analysis. They are not medical advice.
 2. Which measures separate the two groups most (effect size)?
 3. How do lifestyle, medical history and background factors relate to the diagnosis?
 4. How does the handling of outliers change the results?
+   
 
 ## Repository structure
 
