@@ -1,6 +1,6 @@
 # Diabetes dataset: cleaning and visualization
 
-What differs between people with and without a diagnosed diabetes? An exploratory analysis of 100,000 people with Python.
+What differs between people with and without a diagnosed diabetes? An exploratory analysis of 100,000 people with Python.   
 
 ## Main results
 
