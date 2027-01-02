@@ -41,7 +41,7 @@ The interactive charts in `figures/*.html` are not displayed on GitHub. Download
 ## How to run
 
 1. Clone the repository or download it as a zip file.
-2. Install the requirements: `pip install -r requirements.txt`
+2. Install the requirements: `pip install -r requirements.txt`     
 3. Open `diabetes_analysis.ipynb` in JupyterLab, in the same folder as the csv file.
 4. Run `Kernel > Restart Kernel and Run All Cells`.
 
