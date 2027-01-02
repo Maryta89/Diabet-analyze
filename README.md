@@ -30,7 +30,7 @@ These are associations in an exploratory analysis. They are not medical advice.
 ```
 diabetes_analysis.ipynb   the full analysis
 diabetes_dataset.csv      the data
-figures/                  charts (png for static images, html for interactive Plotly charts)
+figures/                  charts (png for static images, html for interactive Plotly charts)          
 results/                  result tables as csv
 requirements.txt
 README.md
